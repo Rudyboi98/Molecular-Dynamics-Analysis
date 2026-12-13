@@ -4,7 +4,7 @@ Summarize precomputed root-mean-square deviation (RMSD) and radius of gyration (
 
 This illustrative cutoff does not establish equilibration. Choose a justified window for your own data. Frame-wise sample standard deviations describe fluctuations. Correlated frames cannot be treated as independent replicates. The script reads summaries only and makes no binding or convergence claim.
 
-![Mean RMSD in nm after the first 20% of frames on synthetic data](sample/preview.svg)
+![Mean RMSD in nm after the first 20% of frames on synthetic data](preview.svg)
 
 ## Run locally
 
@@ -15,7 +15,7 @@ python analyze.py
 python -m unittest -v
 ```
 
-Compare the output in `results/` with [the example summary](sample/summary.csv). For a separate local CSV run `python analyze.py my_data.csv --out results`. Use the exact header below and one unique row per combination of the first two columns.
+Compare the output in `results/` with [the example summary](summary.csv). For a separate local CSV run `python analyze.py my_data.csv --out results`. Use the exact header below and one unique row per combination of the first two columns.
 
 ```csv
 run,time_ns,rmsd_nm,rg_nm
