@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+results/
+*.csv
+!/example.csv
+!/summary.csv
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+.env
+private/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
